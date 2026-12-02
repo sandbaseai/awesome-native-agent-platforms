@@ -51,6 +51,14 @@ Open-source, local-first agent runtime and MCP bridge for governed execution.
 
 The isolation properties depend on the selected deployment backend; this project does not claim universal microVM or kernel isolation. See the [installation guide](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/installation.md) and [security boundary](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/security.md).
 
+### [Sandscale](https://sandscale.dev)
+
+Moves coding-agent work off the laptop.
+
+- Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory
+- Claude Code, Codex and Cursor work in those environments, and teams can start microservices or a development database from templates, all connected
+- Useful for: teams that want agents and services running in parallel at full speed, while engineers keep the agents and workflow they already use
+
 ## Sandbox and Execution Environments
 
 Tools that provide isolated environments for agents to run code, process files, or execute tools.
@@ -84,14 +92,6 @@ Serverless edge computing platform.
 
 - V8 isolate-based runtime
 - Useful for lightweight edge-deployed agent logic and API glue
-
-### [Sandscale](https://sandscale.dev)
-
-Managed Firecracker microVMs for AI coding agents.
-
-- Isolated microVM for each Claude Code, Codex, or Cursor agent
-- Network allowlist, Vault secrets, approvals, DLP, and a hash-chained audit log
-- Useful for: teams that want each coding agent to run in its own sandbox with policy controls
 
 ## Browser Infrastructure
 
