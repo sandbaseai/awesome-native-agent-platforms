@@ -85,6 +85,14 @@ Serverless edge computing platform.
 - V8 isolate-based runtime
 - Useful for lightweight edge-deployed agent logic and API glue
 
+### [Sandscale](https://sandscale.dev)
+
+Managed Firecracker microVMs for AI coding agents.
+
+- Isolated microVM for each Claude Code, Codex, or Cursor agent
+- Network allowlist, Vault secrets, approvals, DLP, and a hash-chained audit log
+- Useful for: teams that want each coding agent to run in its own sandbox with policy controls
+
 ## Browser Infrastructure
 
 Tools for web navigation, browser sessions, screenshots, DOM extraction, and automation workflows.
