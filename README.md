@@ -117,6 +117,15 @@ Open-source browser automation framework.
 
 Tools for routing requests across model providers, standardizing API formats, and managing model fallback.
 
+### [ai-panel](https://github.com/ai-dashboad/ai-panel)
+
+MIT-licensed self-hosted AI API gateway written in Go (Kratos), with a React console.
+
+- OpenAI and Anthropic compatibility, including cross-protocol conversion
+- Multi-upstream key pool with automatic failover, plus RPM/TPM rate limits
+- Prepaid usage billing by model, group, and customer multiplier
+- Useful for: running a self-hosted LLM API gateway in front of several providers
+
 ### [LiteLLM](https://litellm.ai)
 
 Open-source LLM gateway for calling many providers through common API formats.
